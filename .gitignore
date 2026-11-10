@@ -4,3 +4,4 @@ __pycache__/
 .env
 tmp/
 lab3-inventory/
+lab4/data/*.db

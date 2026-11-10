@@ -1,0 +1,6 @@
+FROM python:3.15-slim
+WORKDIR /app
+COPY models.py storage.py migrate.py controllers.py database.py utils.py ./
+COPY data/*.csv ./data/
+ENV DB_PATH=/db/school.db
+CMD ["python", "-u", "database.py"]
