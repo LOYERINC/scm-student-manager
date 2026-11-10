@@ -1,0 +1,2 @@
+# Python 3.10+; the application uses only the standard library.
+# No third-party dependencies are required.
