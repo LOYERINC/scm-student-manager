@@ -1,19 +1,30 @@
-"""Run the student score demonstration."""
+"""Display student records and summary statistics in a readable table."""
 
-from students import STUDENTS
-from utils.helpers import average_score, highest_score, lowest_score
+from collections.abc import Iterable
+
+from students import STUDENTS, Student
+from utils.helpers import score_summary
 
 
-def main():
-    print("Student Score Manager | v1.0")
-    if not STUDENTS:
-        print("No students available. Add records to display statistics.")
-        return
-    for student in STUDENTS:
-        print(f"{student['name']:<16} {student['score']:>3}")
-    print(f"Highest score: {highest_score(STUDENTS)}")
-    print(f"Lowest score:  {lowest_score(STUDENTS)}")
-    print(f"Average score: {average_score(STUDENTS):.2f}")
+def format_report(students: Iterable[Student]) -> str:
+    """Build console output separately from printing, including empty input."""
+    records = list(students)
+    lines = ["Student Score Manager | v1.1", "=" * 42]
+    if not records:
+        return "\n".join(lines + ["No students available. Add records to display statistics."])
+    width = max(20, *(len(student.name) for student in records))
+    lines += [f"{'Student':<{width}} | {'Score':>6}", "-" * (width + 9)]
+    lines += [f"{student.name:<{width}} | {student.score:>6.2f}" for student in records]
+    summary = score_summary(records)
+    lines += ["-" * (width + 9), f"Student count: {summary['count']}"]
+    for label in ("highest", "lowest", "average", "median"):
+        lines.append(f"{label.title() + ' score:':<16} {summary[label]:.2f}")
+    return "\n".join(lines)
+
+
+def main() -> None:
+    """Print the default demonstration; safe when STUDENTS is empty."""
+    print(format_report(STUDENTS))
 
 
 if __name__ == "__main__":

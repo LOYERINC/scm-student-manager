@@ -48,3 +48,25 @@ Published release: https://github.com/LOYERINC/scm-student-manager/releases/tag/
 All four branches and v1.0 are pushed. GitHub rejected main protection with
 HTTP 403: this private repository requires GitHub Pro for protection.
 Collaborator invitations await group members' GitHub usernames.
+
+## Lab 2 maintenance (v1.1)
+
+Published on the `maintenance` branch. Run `python app.py` and
+`python -m unittest discover -s tests -v` as before.
+
+- Corrective: empty datasets show a friendly message instead of crashing.
+- Adaptive: standard-library dataclasses validate names and finite 0-100 scores.
+- Perfective: aligned tables, count, and median score (81.00 for sample data).
+- Preventive: immutable Student records, fresh sample factory, typed helpers,
+  separated formatting, docstrings and regression tests.
+
+`STUDENTS` now contains Student objects: use `.name` and `.score`, not mapping
+indexing. Statistics helpers still accept legacy score dictionaries.
+`load_students([])` returns an empty list; `score_summary([])` returns count 0
+and None statistics. Individual numerical helpers raise ValueError for empty
+input because no numerical answer exists. Invalid input raises ValueError.
+
+Targets Python 3.12 and later. Locally verified with Python 3.13.3.
+GitHub Actions checks Python 3.12, 3.13 and 3.15; consult the actual run status
+before claiming compatibility on a version not installed locally.
+Report: output/pdf/lab2-maintenance-report.pdf.
