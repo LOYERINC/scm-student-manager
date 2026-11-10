@@ -1,0 +1,5 @@
+21dc2fe (tag: v1.1, origin/maintenance, maintenance) Keep the Lab 1 and 2 files small and clear
+e6b8976 Use a short Lab 2 report with screen shot spaces
+ce1ef01 Keep only the Lab 2 tasks and use plain words
+6613618 docs: document Lab 2 maintenance and verification
+f4aef1b feat: validate student records and add maintainable score reporting

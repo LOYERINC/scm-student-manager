@@ -1,0 +1,14 @@
+20dc137 (origin/main, main) Record GitHub publication and private branch protection limitation
+0f57f5c Preserve PDF and screenshot binary contents
+fd0f051 Add Lab 1 PDF report and captured local evidence
+10f094d (tag: v1.0, origin/maint/documentation, origin/feature/student-statistics, origin/dev, maint/documentation, feature/student-statistics, dev) Create modular student manager and document SCM workflow
+
+  dev
+  feature/student-statistics
+  main
+  maint/documentation
+  maintenance
+* reengineering
+
+v1.0            Baseline v1.0: tested student score manager
+v1.1            Lab 2 maintenance

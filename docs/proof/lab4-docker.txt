@@ -1,0 +1,3 @@
+NAME              IMAGE           COMMAND                  SERVICE    CREATED          STATUS                   PORTS
+lab4-app-1        lab4-app        "python -u app.py"       app        24 seconds ago   Up 5 seconds (healthy)   127.0.0.1:8080->8080/tcp
+lab4-database-1   lab4-database   "python -u database.â€¦"   database   24 seconds ago   Up 5 seconds (healthy)   

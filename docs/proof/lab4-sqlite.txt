@@ -1,0 +1,9 @@
+SQLite database: lab4/data/school.db
+
+Students
+[('Amina Yusuf', 85.0), ('David Okafor', 72.0), ('Grace Bello', 94.0), ('Musa Ibrahim', 68.0), ('Tola Adeyemi', 81.0)]
+
+Stock items
+[('Notebook', 10, '500'), ('Pen', 20, '100'), ('Bag', 3, '5000')]
+
+Integrity check: ok

@@ -1,39 +1,56 @@
-# Student Score Manager
+# SEN 401 - Labs 1 to 4
 
-This app shows student names and scores. It is used for Lab 1 and Lab 2.
+## Labs 1 and 2
 
-## Run the app
+Repo: https://github.com/LOYERINC/scm-student-manager
 
-Use Python 3.12 or later.
+- v1.0 holds the first student app.
+- maintenance and v1.1 hold the Lab 2 app.
+- app.py starts it. students.py holds the data and checks it.
+- utils/helpers.py finds the highest, lowest, average, and median scores.
 
 ```powershell
 python app.py
 ```
 
-No extra packages are needed.
+Use Python 3.12 or later. No extra packages are needed.
+The final simple code was run on Python 3.13.3.
 
-## Files
+## Lab 3
 
-- app.py starts the app.
-- students.py holds the list, checks the data, and shows the scores.
-- utils/helpers.py finds the highest, lowest, average, and median scores.
-- requirements.txt states which Python version to use.
-- tests/test_helpers.py holds the checks from Lab 1.
-- output/pdf/ holds the lab reports.
+This is a new, separate repo:
+https://github.com/LOYERINC/scm-inventory-manager/tree/dev
 
-## Lab 2 changes
+The local copy is in lab3-inventory. It has its own Git history.
+The dev branch holds the maintenance work. Its release tag is v1.0.
 
-- Corrective Maintenance: an empty list shows "No students found."
-- Adaptive Maintenance: math.isfinite helps check that scores are valid.
-- Perfective Maintenance: a clear score table and the median score.
-- Preventive Maintenance: small functions, comments, and docstrings.
+## Lab 4
 
-The sample scores give highest 94, lowest 68, average 80, and median 81.
+The refactored code is in lab4 on reengineering:
+https://github.com/LOYERINC/scm-student-manager/tree/reengineering/lab4
 
-The Lab 2 code is on the maintenance branch. Its tag is v1.1.
-The code uses Python 3.12 features or older. It was run on Python 3.13.3.
+```powershell
+cd lab4
+docker compose up --build -d --wait
+```
 
-Repo: https://github.com/LOYERINC/scm-student-manager/tree/maintenance
+Open http://127.0.0.1:8080/ for the results.
+See lab4/README.md for the read and write steps.
+The Docker run passed on a GitHub runner. Docker Desktop is not installed
+on this laptop, so the local Docker run still needs to be done.
 
-The repo is private. GitHub Pro is needed to protect main in this private
-repo. There are no group members to add yet.
+## Report
+
+output/pdf/sen401-labs-report.pdf joins all four labs in one file.
+docs/DESIGN_NOTES.md has the Lab 4 notes and function list.
+docs/diagrams has the before and after pictures.
+docs/screenshots has browser views of saved code and command output.
+The screen tool could not take VS Code captures. The report has spaces
+for those real captures. No browser view is called a VS Code screenshot.
+
+## Details still needed
+
+- Group names, matric numbers, and each person's task.
+- The group leader's office-hour booking and the link for the group.
+- Main protection: GitHub rejected this on the Free private repo.
+  GitHub Pro is needed to turn it on while keeping the repo private.
