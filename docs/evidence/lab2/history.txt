@@ -1,8 +1,0 @@
-f4aef1b (HEAD -> maintenance, origin/maintenance) feat: validate student records and add maintainable score reporting
-aed650b fix: prevent empty student list from crashing the console app
-20dc137 (origin/main, main) Record GitHub publication and private branch protection limitation
-0f57f5c Preserve PDF and screenshot binary contents
-fd0f051 Add Lab 1 PDF report and captured local evidence
-10f094d (tag: v1.0, origin/maint/documentation, origin/feature/student-statistics, origin/dev, maint/documentation, feature/student-statistics, dev) Create modular student manager and document SCM workflow
-
-maintenance
