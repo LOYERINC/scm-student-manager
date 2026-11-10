@@ -1,0 +1,17 @@
+Python 3.13.3
+test_empty_students_is_friendly (test_app.ApplicationTests.test_empty_students_is_friendly) ... ok
+test_boundaries_and_ties (test_helpers.ScoreTests.test_boundaries_and_ties) ... ok
+test_demo_statistics (test_helpers.ScoreTests.test_demo_statistics) ... ok
+test_empty_records (test_helpers.ScoreTests.test_empty_records) ... ok
+test_invalid_scores (test_helpers.ScoreTests.test_invalid_scores) ... ok
+test_console_formatting_and_input_unchanged (test_maintenance.MaintenanceTests.test_console_formatting_and_input_unchanged) ... ok
+test_fresh_lists_and_immutable_students (test_maintenance.MaintenanceTests.test_fresh_lists_and_immutable_students) ... ok
+test_loading_empty_and_invalid_records (test_maintenance.MaintenanceTests.test_loading_empty_and_invalid_records) ... ok
+test_median_odd_even_and_single (test_maintenance.MaintenanceTests.test_median_odd_even_and_single) ... ok
+test_summary_empty_and_generator (test_maintenance.MaintenanceTests.test_summary_empty_and_generator) ... ok
+test_validation_and_name_normalization (test_maintenance.MaintenanceTests.test_validation_and_name_normalization) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.004s
+
+OK
