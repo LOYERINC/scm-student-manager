@@ -1,5 +1,8 @@
 name: Lab 4 Docker run
 on:
+  push:
+    branches: [reengineering]
+    paths: ["lab4/**", ".github/workflows/lab4-docker.yml"]
   workflow_dispatch:
 jobs:
   compose:
