@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import app; app.STUDENTS=[]; app.main()
+                                 ~~~~~~~~^^
+  File "C:\Users\user\Documents\ChatGPT\sciil\app.py", line 11, in main
+    print(f"Highest score: {highest_score(STUDENTS)}")
+                            ~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\user\Documents\ChatGPT\sciil\utils\helpers.py", line 15, in highest_score
+    return max(_scores(students))
+               ~~~~~~~^^^^^^^^^^
+  File "C:\Users\user\Documents\ChatGPT\sciil\utils\helpers.py", line 7, in _scores
+    raise ValueError("At least one student is required")
+ValueError: At least one student is required
+Student Score Manager | v1.0
