@@ -9,11 +9,11 @@
 5. Tag the tested source commit with annotated tag v1.0.
 6. Record the source commit and verification results in the PDF report.
 
-## GitHub steps still required
+## GitHub publication completed
 
-The installed GitHub CLI reported invalid stored credentials during setup.
-Authenticate interactively with `gh auth login -h github.com` first.
-Then run from this repository:
+Authentication succeeded as LOYERINC. The private repository, all four branches,
+and v1.0 release are published at https://github.com/LOYERINC/scm-student-manager.
+The following commands document the completed publication:
 
 ```powershell
 gh repo create scm-student-manager --private --source=. --remote=origin --push
@@ -21,6 +21,12 @@ git push origin dev feature/student-statistics maint/documentation
 git push origin v1.0
 gh release create v1.0 --title "Baseline v1.0" --notes-file RELEASE_NOTES.md
 ```
+
+## Remaining account and group tasks
+
+The main-protection API request returned HTTP 403: "Upgrade to GitHub Pro or
+make this repository public to enable this feature." The repository remains
+private as required. An account upgrade is needed before retrying protection.
 
 Open repository Settings > Collaborators and invite the actual group members
 using their GitHub usernames. Accept invitations from each member's account.

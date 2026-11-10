@@ -9,4 +9,5 @@ Initial SCM laboratory baseline.
 
 Expected demonstration: highest 94, lowest 68, average 80.00.
 
-This is a local annotated Git tag. GitHub Release publication is pending.
+Annotated Git tag v1.0 is published as a GitHub Release:
+https://github.com/LOYERINC/scm-student-manager/releases/tag/v1.0

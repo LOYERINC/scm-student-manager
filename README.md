@@ -41,5 +41,10 @@ of the `feature/*` and `maint/*` naming patterns. Git cannot create a branch
 whose literal name contains `*`. All initial branches share the v1.0 baseline.
 See [SCM workflow](docs/SCM_WORKFLOW.md) for publishing and review steps.
 
-The repository is currently local. GitHub privacy, collaborators, protection,
-push and a published release must be verified after authentication.
+Private repository: https://github.com/LOYERINC/scm-student-manager
+
+Published release: https://github.com/LOYERINC/scm-student-manager/releases/tag/v1.0
+
+All four branches and v1.0 are pushed. GitHub rejected main protection with
+HTTP 403: this private repository requires GitHub Pro for protection.
+Collaborator invitations await group members' GitHub usernames.
