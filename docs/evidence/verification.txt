@@ -1,0 +1,19 @@
+Student Score Manager | v1.0
+Amina Yusuf       85
+David Okafor      72
+Grace Bello       94
+Musa Ibrahim      68
+Tola Adeyemi      81
+Highest score: 94
+Lowest score:  68
+Average score: 80.00
+
+test_boundaries_and_ties (test_helpers.ScoreTests.test_boundaries_and_ties) ... ok
+test_demo_statistics (test_helpers.ScoreTests.test_demo_statistics) ... ok
+test_empty_records (test_helpers.ScoreTests.test_empty_records) ... ok
+test_invalid_scores (test_helpers.ScoreTests.test_invalid_scores) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

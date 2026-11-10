@@ -1,0 +1,10 @@
+10f094d (HEAD -> main, tag: v1.0, maint/documentation, feature/student-statistics, dev) Create modular student manager and document SCM workflow
+
+Branches:
+  dev
+  feature/student-statistics
+* main
+  maint/documentation
+
+Baseline commit:
+10f094d8302b6dcc87ab6d8d79fdd30756a56580
