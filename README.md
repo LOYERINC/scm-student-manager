@@ -1,45 +1,80 @@
 # SEN 401
 
-## Labs 1 and 2
+## Where each lab is saved
 
-The first student app is saved at v1.0.
-The Lab 2 app is on maintenance and at v1.1.
-Use that branch to run python app.py for the student scores.
+- main and v1.0: the first student app for Lab 1.
+- maintenance and v1.1: the student app after Lab 2 fixes.
+- reengineering: the Lab 4 app in this file tree.
+- Lab 3 has its own repo: https://github.com/LOYERINC/scm-inventory-manager/tree/dev
 
-## Lab 3
+## What each Lab 4 file does
 
-This task needs a new repo. It is here:
-https://github.com/LOYERINC/scm-inventory-manager/tree/dev
+| File | Job |
+|---|---|
+| app.py | Runs the app on port 8080. Sends requests to the data service. |
+| database.py | Runs the data service on port 8000. Handles reads and writes. |
+| models.py | Checks names, scores, quantities, and prices. |
+| controllers.py | Finds score results and total stock value. Passes checked rows to storage. |
+| storage.py | Opens SQLite. Makes tables. Reads and saves rows. |
+| migrate.py | Checks the CSV rows and loads them into SQLite once. |
+| utils.py | Sends JSON replies for both services. |
+| students.csv | Holds the student names and scores to load. |
+| inventory.csv | Holds item names, quantities, and prices to load. |
+| school.db | A saved copy of the SQLite data. |
+| Dockerfile.app | Tells Docker how to build the app service. |
+| Dockerfile.database | Tells Docker how to build the data service. |
+| docker-compose.yml | Starts both services, joins them, checks them, and keeps the data volume. |
+| requirements.txt | States the Python version. No extra Python packages are needed. |
+| README.md | This file explains the project and how to run it. |
+| report.pdf | The one report for Labs 1 to 4, with notes and screen shots. |
+| .gitignore | Tells Git to skip local settings and files made when Python runs. Optional setup file. |
+| .gitattributes | Tells Git the PDF, image, and database files are not plain text. Optional setup file. |
+| .dockerignore | Skips Python cache files and school.db during a Docker build. Optional setup file. |
 
-## Lab 4
+Docker keeps its live SQLite data in the school-data volume.
+school.db in the repo is a saved copy. The live app reads and writes
+through the data service.
 
-The Lab 4 files are at the top level on reengineering.
+## Run Lab 4
 
-- app.py starts the app service.
-- database.py starts the data service.
-- models.py checks the data.
-- controllers.py finds the results.
-- storage.py reads and writes SQLite.
-- migrate.py moves the CSV rows into SQLite.
-- utils.py holds the shared reply code.
-- students.csv and inventory.csv hold the source data.
-- school.db is the saved SQLite file.
-- The two Dockerfiles and docker-compose.yml run both services.
+Use Docker Desktop and Docker Compose:
 
 ```powershell
 docker compose up --build -d --wait
+docker compose ps
 ```
 
-Open http://127.0.0.1:8080/ to see the results.
-Use /students and /inventory to read rows or send JSON with POST to save a row.
+Open http://127.0.0.1:8080/ for the results.
+Use /students and /inventory to read rows. Send a JSON POST to either
+path to add or edit a row. /health checks that the data service is ready.
 
 ```powershell
 docker compose down
 ```
 
-Use Python 3.12 or later. No extra packages are needed.
-The Docker run passed on GitHub. A local Docker Desktop run is still needed.
+This stops the services and keeps the saved data volume.
+The local Docker run passed on 11 November 2026. Both services were
+healthy. Reads, writes, bad-data checks, and a restart check passed.
 
-report.pdf covers all four labs. It holds the notes, diagrams, and saved output.
-Group details and real VS Code shots still need to be added.
-Main protection is blocked by the private repo's GitHub Free plan.
+## Which screen shots does the guide ask for?
+
+| Lab | Shots named in the guide |
+|---|---|
+| 1 | File tree and Git commit history. |
+| 2 | Code before and after the fixes; branch and commit history; console output. The guide names VS Code too. |
+| 3 | git log --oneline; git log --graph; branch structure and commit history. |
+| 4 | Module diagram; new file tree; SQLite data or running FastAPI endpoints. We chose SQLite. |
+
+Lab 4 also asks for running containers and a working app. The local
+Docker Compose shot shows both services running. The app result shot
+helps show that the app works. The guide does not name one exact Docker
+screen or command for that proof.
+
+The Lab 1 Private badge, GitHub branch page, release page, and protection
+warning are extra proof shots. They are useful, but are not named as
+required shots. No photos or AI-made pictures are needed.
+
+## Still open
+
+Main protection is not active. GitHub blocked it on this private Free
+repo. Task roles and the office-hour booking still need to be stated.
