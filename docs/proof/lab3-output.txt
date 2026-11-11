@@ -1,8 +1,0 @@
-Inventory Manager
-Item            Quantity      Price
------------------------------------
-Notebook              10     500.00
-Pen                   20     100.00
-Bag                    3    5000.00
------------------------------------
-Total stock value: 22000.00

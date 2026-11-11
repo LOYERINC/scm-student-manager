@@ -5,7 +5,7 @@ import sqlite3
 from contextlib import closing
 from pathlib import Path
 
-DB_PATH = Path(os.environ.get("DB_PATH", "data/school.db"))
+DB_PATH = Path(os.environ.get("DB_PATH", "school.db"))
 
 
 def connect() -> sqlite3.Connection:

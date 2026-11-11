@@ -2,14 +2,14 @@ name: Lab 4 Docker run
 on:
   push:
     branches: [reengineering]
-    paths: ["lab4/**", ".github/workflows/lab4-docker.yml"]
+    paths: ["*.py", "*.csv", "Dockerfile.*", "docker-compose.yml", ".github/workflows/lab4-docker.yml"]
   workflow_dispatch:
 jobs:
   compose:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: lab4
+        working-directory: .
     steps:
       - uses: actions/checkout@v4
       - name: Build and start both services
@@ -33,7 +33,7 @@ jobs:
         if: always()
         with:
           name: lab4-docker-proof
-          path: lab4/proof/
+          path: proof/
       - name: Stop the test services
         if: always()
         run: docker compose down

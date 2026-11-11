@@ -13,7 +13,7 @@ def migrate() -> None:
     with closing(connect()) as db, db:
         if db.execute("SELECT 1 FROM migrations WHERE name='csv-v1'").fetchone():
             return
-        folder = Path(__file__).parent / "data"
+        folder = Path(__file__).parent
         with (folder / "students.csv").open(newline="") as source:
             students = [student_record({"name": row["name"], "score": float(row["score"])}) for row in csv.DictReader(source)]
         with (folder / "inventory.csv").open(newline="") as source:

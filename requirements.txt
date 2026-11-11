@@ -1,1 +1,1 @@
-# Python 3.12 or later. No extra packages are needed.
+# Python 3.12 or later. Standard library only.

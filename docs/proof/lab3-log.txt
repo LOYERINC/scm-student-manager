@@ -1,6 +1,0 @@
-ed057c5 | LOYERINC | 2026-11-10 | Record the change log and Configuration Status Accounting
-b8c2a02 | LOYERINC | 2026-11-10 | Preventive Maintenance: split data checks into small functions
-27ccbe2 | LOYERINC | 2026-11-10 | Perfective Maintenance: show a clear stock table
-ee84f08 | LOYERINC | 2026-11-10 | Adaptive Maintenance: use Decimal for money sums
-4f6d6a9 | LOYERINC | 2026-11-10 | Corrective Maintenance: multiply quantity by price
-7e32f54 | LOYERINC | 2026-11-10 | Add the Lab 3 stock app with the given sum error
